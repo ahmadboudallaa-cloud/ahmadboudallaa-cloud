@@ -1,163 +1,95 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A0A0A&customColorList=6,11,16&height=180&section=header&text=Ahmed%20Boudallaa&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Web%20Developer%20%7C%20React%20%26%20Laravel&descAlignY=58&descAlign=50" alt="Header" />
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=YouCode+%E2%80%A2+Nador+%26+Oujda;Construction+d'applications+web+compl%C3%A8tes+%26+scalables;Ouvert+aux+opportunit%C3%A9s+%26+stages+Full+Stack" alt="Typing" />
+</p>
 
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,50:0F172A,100:0369A1&text=AHMED%20BOUDALLAA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=17&descAlignY=58&animation=fadeIn&stroke=38BDF8&strokeWidth=1](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:020617,50:0F172A,100:0369A1\&text=AHMED%20BOUDALLAA\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20WEB%20DEVELOPER\&descSize=17\&descAlignY=58\&animation=fadeIn\&stroke=38BDF8\&strokeWidth=1)" width="100%" />
-
-\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+modern+web+experiences+%F0%9F%9A%80;React+%7C+Laravel+%7C+JavaScript;Turning+ideas+into+real+applications;Always+learning.+Always+building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Building+modern+web+experiences+%F0%9F%9A%80;React+%7C+Laravel+%7C+JavaScript;Turning+ideas+into+real+applications;Always+learning.+Always+building)." alt="Typing SVG" />
-
-\<br/>\<br/>
-
-\<a href="[https://ahmedbd.site](https://ahmedbd.site)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-020617?style=for-the-badge&logo=googlechrome&logoColor=38BDF8](https://img.shields.io/badge/PORTFOLIO-020617?style=for-the-badge\&logo=googlechrome\&logoColor=38BDF8)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/ahmed-boudallaa-343642360/](https://www.linkedin.com/in/ahmed-boudallaa-343642360/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LINKEDIN-020617?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)" />
-\</a>
-\<a href="mailto\:ahmadboudallaa\@gmail.com">
-\<img src="[https://img.shields.io/badge/CONTACT-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8](https://img.shields.io/badge/CONTACT-020617?style=for-the-badge\&logo=gmail\&logoColor=38BDF8)" />
-\</a>
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=ahmadboudallaa-cloud&style=flat-square&color=0284C7&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=ahmadboudallaa-cloud\&style=flat-square\&color=0284C7\&label=PROFILE+VIEWS)" />
-
-\</div>
+<p align="center">
+  <a href="https://ahmedbd.site"><img src="https://img.shields.io/badge/Portfolio-ahmedbd.site-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
+  <a href="https://www.linkedin.com/in/ahmed-boudallaa-343642360/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Boudallaa-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /></a>
+  <a href="mailto:ahmadboudallaa@gmail.com"><img src="https://img.shields.io/badge/Email-ahmadboudallaa%40gmail.com-0A0A0A?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
+</p>
 
 ---
 
-## `01` — ABOUT ME
+## 🚀 À propos
 
-```javascript
-const ahmed = {
-    role: "Full Stack Web Developer",
-    location: "Morocco 🇲🇦",
-    education: "YouCode — Nador",
-    experience: "Full Stack Internship",
-    
-    frontend: ["HTML", "CSS", "JavaScript", "React"],
-    backend: ["PHP", "Laravel"],
-    database: ["MySQL", "SQL"],
-    tools: ["Git", "GitHub", "Figma", "Jira"],
-    
-    currentlyLearning: ["Advanced JavaScript", "Docker"],
-    interests: ["Web Development", "UI/UX", "Problem Solving"],
-    
-    goal: "Building useful digital experiences."
-};
-```
+Développeur **Full Stack** curieux, rigoureux et orienté produit, formé à **YouCode**[cite: 1]. J'aime transformer des besoins métiers concrets en interfaces fluides et architectures backend fiables, en apprenant en continu par la pratique et la documentation[cite: 1].
 
-I build modern, responsive and functional web applications, combining clean frontend interfaces with reliable backend systems.
-
-I enjoy turning real-world requirements into practical digital solutions, exploring new technologies and improving my development skills through hands-on projects.
-
-- 🎓 Full Stack Web Development — YouCode.
-- 💼 Full Stack Web Developer Intern — Soft Cactus.
-- 🌍 Based in Morocco.
-- 🚀 Open to professional opportunities and internships.
+* **Langues :** Arabe *(natif)* • Français *(courant)* • Anglais *(intermédiaire)*[cite: 1]
+* **Soft skills :** Autonomie • Rigueur • Esprit d'équipe • Sens des priorités • Persévérance[cite: 1]
 
 ---
 
-## `02` — TECH STACK
+## 🛠️ Stack Technique
 
-\<div align="center">
+#### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-111111?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
 
-### FRONTEND
+#### Backend & Base de données
+![PHP](https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap\&theme=dark)" />
-
-### BACKEND & DATABASE
-
-\<img src="[https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark](https://skillicons.dev/icons?i=php,laravel,mysql\&theme=dark)" />
-
-### TOOLS & WORKFLOW
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,docker\&theme=dark)" />
-
-\</div>
-
----
-
-## `03` — EXPERIENCE
-
-### Full Stack Web Developer Intern
-
-**Soft Cactus** · May 2026 — July 2026
-
-- Developed presentation websites with administration dashboards.
-- Built frontend interfaces and implemented backend logic.
-- Worked on content management and administrative functionality.
+#### Outils & Workflow
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Figma](https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Jira](https://img.shields.io/badge/Jira-111111?style=for-the-badge&logo=jira&logoColor=0052CC)
+![Trello](https://img.shields.io/badge/Trello-111111?style=for-the-badge&logo=trello&logoColor=0079BF)
+![Canva](https://img.shields.io/badge/Canva-111111?style=for-the-badge&logo=canva&logoColor=00C4CC)
 
 ---
 
-## `04` — FEATURED PROJECTS
+## 💼 Expérience
 
-### 🌐 Organisme Badr
-
-**React · Laravel · MySQL · i18next**
-
-A multilingual and responsive website featuring contact and donation forms, with an administration dashboard for content management.
-
-[↗ Live Demo](https://organisme-badr.vercel.app/)
-
-### 🚗 Lavagini
-
-**Web & Mobile · Reservation Platform**
-
-A vehicle washing reservation platform connecting customers, cleaners and administrators through a centralized management system.
-
-[↗ GitHub Repository](https://github.com/ahmadboudallaa-cloud/Lavagini)
-
-### 🌱 FloraDesk
-
-**JavaScript · Vite · Tailwind CSS · Open-Meteo API**
-
-A nursery management application featuring plant inventory, stock monitoring, dynamic statistics and agricultural weather information.
-
-[↗ Live Application](https://ahmadboudallaa-cloud.github.io/FloraDesk/)
+> **Développeur Web Full Stack (Stage) — Soft Cactus**  
+> `Mai 2026 – Juillet 2026`  
+> Développement de sites web présentatifs avec back-office : création d'interfaces frontend, gestion de la logique backend et mise en place de l'administration de contenu[cite: 1].
 
 ---
 
-## `05` — GITHUB ANALYTICS
+## 🎓 Formation
 
-\<div align="center">
+> **Développeur Full-Stack — YouCode** *(Nador)*  
+> `Septembre 2025 – Présent`  
+> Développement d'applications web complètes (front-end & back-end)[cite: 1].
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=ahmadboudallaa-cloud&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ahmadboudallaa-cloud\&show_icons=true\&hide_border=true\&bg_color=020617\&title_color=38BDF8\&icon_color=38BDF8\&text_color=CBD5E1\&rank_icon=github)" />
+> **2ème année Comptabilité, Finance & Fiscalité — FSJESO** *(Oujda)*  
+> `Septembre 2023 – Juin 2025`[cite: 1]
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadboudallaa-cloud&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadboudallaa-cloud\&layout=compact\&hide_border=true\&bg_color=020617\&title_color=38BDF8\&text_color=CBD5E1)" />
-
-\<br/>\<br/>
-
-\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=ahmadboudallaa-cloud&hide_border=true&background=020617&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8](https://github-readme-streak-stats.herokuapp.com/?user=ahmadboudallaa-cloud\&hide_border=true\&background=020617\&stroke=1E293B\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&sideLabels=CBD5E1\&dates=94A3B8)" />
-
-\</div>
+> **Baccalauréat Option Sciences Économiques — Lycée Technique Mehdi Ben Barka** *(Oujda)*  
+> `Juin 2023`[cite: 1]
 
 ---
 
-## `06` — CONTRIBUTION ACTIVITY
+## ⚡ Projets Sélectionnés
 
-\<div align="center">
+> **Organisme Badr** — `React` `Laravel` `Multilingue (AR / FR / EN)`  
+> Site web responsive avec formulaires de contact et de don, ainsi qu'un espace d'administration pour gérer le contenu[cite: 1].  
+> 🔗 [organisme-badr.vercel.app](https://organisme-badr.vercel.app/)
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ahmadboudallaa-cloud&bg_color=020617&color=38BDF8&line=0284C7&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ahmadboudallaa-cloud\&bg_color=020617\&color=38BDF8\&line=0284C7\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
-
-\</div>
+> **Lavagini** — `Projet Fil Rouge 2026` `Web & Mobile` `Réservation`  
+> Plateforme de réservation de lavage de véhicules à domicile : demandes clients, gestion des missions pour les laveurs et supervision complète (commandes, paiements, utilisateurs, zones) côté admin[cite: 1].  
+> 🔗 [github.com/ahmadboudallaa-cloud/Lavagini](https://github.com/ahmadboudallaa-cloud/Lavagini)
 
 ---
 
-## `07` — LET'S CONNECT
+## 📈 Statistiques GitHub
 
-\<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmadboudallaa-cloud&show_icons=true&theme=dark&ring_color=38BDF8&title_color=FFFFFF&icon_color=38BDF8&text_color=D4D4D8&bg_color=0A0A0A&border_color=262626" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadboudallaa-cloud&layout=compact&theme=dark&title_color=FFFFFF&text_color=D4D4D8&bg_color=0A0A0A&border_color=262626" height="165" />
+</p>
 
-**Have an interesting project or opportunity? Let's build something great together.**
-
-\<a href="[https://ahmedbd.site](https://ahmedbd.site)"> \<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0284C7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
-
-\<a href="mailto\:ahmadboudallaa\@gmail.com"> \<img src="[https://img.shields.io/badge/GET_IN_TOUCH-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8](https://img.shields.io/badge/GET_IN_TOUCH-020617?style=for-the-badge\&logo=gmail\&logoColor=38BDF8)" /> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0369A1,50:0F172A,100:020617](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:0369A1,50:0F172A,100:020617)" width="100%" />
-
-\</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A0A0A&customColorList=6,11,16&height=100&section=footer" alt="Footer" />
+</p>
