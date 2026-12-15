@@ -1,164 +1,95 @@
-<div align="center">
-
-<!-- Bannière animée (Typing SVG) -->
-<a href="https://ahmedbd.site">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Salut+%F0%9F%91%8B%2C+je+suis+Ahmed+Boudallaa;D%C3%A9veloppeur+Web+Full+Stack;React+%7C+Laravel+%7C+MySQL;Bienvenue+sur+mon+GitHub+!" alt="Typing SVG" />
-</a>
-
 <p align="center">
-  <b>💻 Full Stack Web Developer</b> &nbsp;•&nbsp; <b>📍 YouCode Nador</b> &nbsp;•&nbsp; <b>🌐 <a href="https://ahmedbd.site">ahmedbd.site</a></b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A0A0A&customColorList=6,11,16&height=180&section=header&text=Ahmed%20Boudallaa&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Web%20Developer%20%7C%20React%20%26%20Laravel&descAlignY=58&descAlign=50" alt="Header" />
 </p>
 
-<!-- Badges de contact rapide -->
 <p align="center">
-  <a href="https://ahmedbd.site">
-    <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ahmed-boudallaa-343642360/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ahmadboudallaa@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=YouCode+%E2%80%A2+Nador+%26+Oujda;Construction+d'applications+web+compl%C3%A8tes+%26+scalables;Ouvert+aux+opportunit%C3%A9s+%26+stages+Full+Stack" alt="Typing" />
 </p>
 
-</div>
+<p align="center">
+  <a href="https://ahmedbd.site"><img src="https://img.shields.io/badge/Portfolio-ahmedbd.site-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
+  <a href="https://www.linkedin.com/in/ahmed-boudallaa-343642360/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Boudallaa-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" /></a>
+  <a href="mailto:ahmadboudallaa@gmail.com"><img src="https://img.shields.io/badge/Email-ahmadboudallaa%40gmail.com-0A0A0A?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
+</p>
 
 ---
 
-## 🚀 À propos de moi
+## 🚀 À propos
 
-Étudiant en développement Full Stack à **YouCode (Nador)**, je conçois des applications web **complètes, performantes et maintenables**[cite: 1]. Curieux, rigoureux et orienté solutions, je m'adapte rapidement aux nouvelles technologies grâce à une approche basée sur la pratique et la documentation[cite: 1].
+Développeur **Full Stack** curieux, rigoureux et orienté produit, formé à **YouCode**[cite: 1]. J'aime transformer des besoins métiers concrets en interfaces fluides et architectures backend fiables, en apprenant en continu par la pratique et la documentation[cite: 1].
 
-- 🔭 **En ce moment :** Développement d'applications modernes avec **React** & **Laravel**[cite: 1].
-- 🎯 **Objectif :** À la recherche d'une nouvelle opportunité / stage en développement web pour mettre à profit mes compétences Full Stack[cite: 1].
-- 🌍 **Langues :** Arabe (Maternelle) • Français (Courant) • Anglais (Intermédiaire)[cite: 1].
-
----
-
-## 🛠️ Stack Technique & Outils
-
-<div align="center">
-
-### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### ⚙️ Backend & Bases de données
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🧰 Outils, Design & Gestion de projet
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-
-</div>
+* **Langues :** Arabe *(natif)* • Français *(courant)* • Anglais *(intermédiaire)*[cite: 1]
+* **Soft skills :** Autonomie • Rigueur • Esprit d'équipe • Sens des priorités • Persévérance[cite: 1]
 
 ---
 
-## 💼 Expérience & 🎓 Formation
+## 🛠️ Stack Technique
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">💼 Expérience Professionnelle</h3>
-      <p>
-        <b>🏢 Soft Cactus</b> — <i>Développeur Web Full Stack (Stage)</i><br>
-        <code>📅 Mai 2026 – Juillet 2026</code>
-      </p>
-      <ul>
-        <li>Développement de sites web vitrines avec back-office sur mesure[cite: 1].</li>
-        <li>Création d'interfaces frontend responsives[cite: 1].</li>
-        <li>Gestion de la logique backend et de l'administration de contenu[cite: 1].</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 Formation & Éducation</h3>
-      <p>
-        <b>💻 YouCode (Nador)</b> — <i>Développeur Full-Stack</i><br>
-        <code>📅 Septembre 2025 – Présent</code><br>
-        <sub>Développement d'applications web complètes (Front-end & Back-end)[cite: 1].</sub>
-      </p>
-      <p>
-        <b>🏛️ FSJESO (Oujda)</b> — <i>2ème année Comptabilité, Finance & Fiscalité</i><br>
-        <code>📅 Septembre 2023 – Juin 2025</code>
-      </p>
-      <p>
-        <b>🏫 Lycée Technique Mehdi Ben Barka (Oujda)</b> — <i>Baccalauréat Sciences Économiques</i><br>
-        <code>📅 Juin 2023</code>
-      </p>
-    </td>
-  </tr>
-</table>
+#### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-111111?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+
+#### Backend & Base de données
+![PHP](https://img.shields.io/badge/PHP-111111?style=for-the-badge&logo=php&logoColor=777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-111111?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
+
+#### Outils & Workflow
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Figma](https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Jira](https://img.shields.io/badge/Jira-111111?style=for-the-badge&logo=jira&logoColor=0052CC)
+![Trello](https://img.shields.io/badge/Trello-111111?style=for-the-badge&logo=trello&logoColor=0079BF)
+![Canva](https://img.shields.io/badge/Canva-111111?style=for-the-badge&logo=canva&logoColor=00C4CC)
 
 ---
 
-## 🌟 Projets Phares
+## 💼 Expérience
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🌍 Organisme Badr</h3>
-      <p align="center">
-        <code>React</code> • <code>Laravel</code> • <code>Multilingue</code>
-      </p>
-      <p>
-        Plateforme web responsive et multilingue (<b>Arabe, Français, Anglais</b>) développée pour l'organisme Badr[cite: 1]. Intègre des formulaires de contact et de dons ainsi qu'un espace d'administration complet pour la gestion de contenu[cite: 1].
-      </p>
-      <p align="center">
-        <a href="https://organisme-badr.vercel.app/">
-          <img src="https://img.shields.io/badge/Voir_le_site-Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🚗 Lavagini</h3>
-      <p align="center">
-        <code>Full Stack</code> • <code>Web & Mobile</code> • <code>Booking</code>
-      </p>
-      <p>
-        Application de réservation de lavage de véhicules à domicile[cite: 1]. Permet aux clients de commander un service, aux laveurs de gérer leurs missions et à l'administrateur de superviser commandes, paiements et zones d'intervention[cite: 1].
-      </p>
-      <p align="center">
-        <a href="https://github.com/ahmadboudallaa-cloud/Lavagini">
-          <img src="https://img.shields.io/badge/Code_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+> **Développeur Web Full Stack (Stage) — Soft Cactus**  
+> `Mai 2026 – Juillet 2026`  
+> Développement de sites web présentatifs avec back-office : création d'interfaces frontend, gestion de la logique backend et mise en place de l'administration de contenu[cite: 1].
 
 ---
 
-## 📊 Statistiques GitHub
+## 🎓 Formation
 
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=ahmadboudallaa-cloud&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadboudallaa-cloud&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
+> **Développeur Full-Stack — YouCode** *(Nador)*  
+> `Septembre 2025 – Présent`  
+> Développement d'applications web complètes (front-end & back-end)[cite: 1].
+
+> **2ème année Comptabilité, Finance & Fiscalité — FSJESO** *(Oujda)*  
+> `Septembre 2023 – Juin 2025`[cite: 1]
+
+> **Baccalauréat Option Sciences Économiques — Lycée Technique Mehdi Ben Barka** *(Oujda)*  
+> `Juin 2023`[cite: 1]
 
 ---
 
-## 📫 Me Contacter
+## ⚡ Projets Sélectionnés
 
-<div align="center">
+> **Organisme Badr** — `React` `Laravel` `Multilingue (AR / FR / EN)`  
+> Site web responsive avec formulaires de contact et de don, ainsi qu'un espace d'administration pour gérer le contenu[cite: 1].  
+> 🔗 [organisme-badr.vercel.app](https://organisme-badr.vercel.app/)
 
-| 🌐 Portfolio | 💼 LinkedIn | 📧 Email | 📱 Téléphone |
-| :---: | :---: | :---: | :---: |
-| [ahmedbd.site](https://ahmedbd.site) | [Ahmed Boudallaa](https://www.linkedin.com/in/ahmed-boudallaa-343642360/) | [ahmadboudallaa@gmail.com](mailto:ahmadboudallaa@gmail.com) | `+212 706809988` |
+> **Lavagini** — `Projet Fil Rouge 2026` `Web & Mobile` `Réservation`  
+> Plateforme de réservation de lavage de véhicules à domicile : demandes clients, gestion des missions pour les laveurs et supervision complète (commandes, paiements, utilisateurs, zones) côté admin[cite: 1].  
+> 🔗 [github.com/ahmadboudallaa-cloud/Lavagini](https://github.com/ahmadboudallaa-cloud/Lavagini)
 
-<br>
+---
 
-⭐ **N’hésitez pas à explorer mes dépôts et à me contacter pour collaborer sur des projets Full Stack !**
+## 📈 Statistiques GitHub
 
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmadboudallaa-cloud&show_icons=true&theme=dark&ring_color=38BDF8&title_color=FFFFFF&icon_color=38BDF8&text_color=D4D4D8&bg_color=0A0A0A&border_color=262626" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadboudallaa-cloud&layout=compact&theme=dark&title_color=FFFFFF&text_color=D4D4D8&bg_color=0A0A0A&border_color=262626" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A0A0A&customColorList=6,11,16&height=100&section=footer" alt="Footer" />
+</p>
